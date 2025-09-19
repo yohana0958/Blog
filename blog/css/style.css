@@ -1,0 +1,22 @@
+body{
+    background-color: rgb(223, 184, 226);
+}
+.Blog{
+    margin-left:180px;
+    font-size:2rem;
+}
+.texto1{
+    font-size: 2rem;
+    margin-left: 90px;
+    margin-right: 90px;
+    margin-top: 40px;
+}
+
+.imagem{
+    margin-top: 40px;
+    margin-left: 450px;
+}
+iframe{
+    margin-top: 40px;
+    margin-left: 380px;
+}
